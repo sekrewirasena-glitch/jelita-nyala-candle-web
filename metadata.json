@@ -1,0 +1,8 @@
+{
+  "name": "Jelita Nyala",
+  "description": "Toko lilin aromaterapi ramah lingkungan dari minyak jelantah murni untuk meja belajar, kamar kos, dan kado hemat pelajar serta mahasiswa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
